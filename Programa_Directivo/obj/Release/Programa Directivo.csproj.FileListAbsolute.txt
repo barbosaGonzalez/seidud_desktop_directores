@@ -1,0 +1,15 @@
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Release\Programa Directivo.exe.config
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Release\Programa Directivo.exe
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Release\Programa Directivo.pdb
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa_Directivo.frmInforme.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa_Directivo.frmCambiaContra.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa_Directivo.frmDerechos.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa_Directivo.frmLogin.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa_Directivo.frmMenuPrincipal.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa_Directivo.frmMenuReporte.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa_Directivo.frmReporte.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa_Directivo.Properties.Resources.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa Directivo.csproj.GenerateResource.Cache
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa Directivo.exe
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa Directivo.pdb
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Release\Programa Directivo.csprojResolveAssemblyReference.cache

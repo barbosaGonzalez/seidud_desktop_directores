@@ -1,0 +1,20 @@
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Debug\Programa Directivo.exe.config
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Debug\Programa Directivo.exe
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Debug\Programa Directivo.pdb
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Debug\InputKey.dll
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Debug\itextsharp.dll
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Debug\itextsharp.pdfa.dll
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Debug\Microsoft.VisualBasic.PowerPacks.dll
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\bin\Debug\MySql.Data.dll
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa Directivo.csprojResolveAssemblyReference.cache
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa_Directivo.frmInforme.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa_Directivo.frmCambiaContra.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa_Directivo.frmDerechos.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa_Directivo.frmLogin.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa_Directivo.frmMenuPrincipal.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa_Directivo.frmMenuReporte.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa_Directivo.frmReporte.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa_Directivo.Properties.Resources.resources
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa Directivo.csproj.GenerateResource.Cache
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa Directivo.exe
+C:\Users\Edsel\Google Drive\Pegasus\SEIDUD\Programas\Programa Directivo\Programa Directivo\obj\Debug\Programa Directivo.pdb
