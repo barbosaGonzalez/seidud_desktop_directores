@@ -1,0 +1,1 @@
+# seidud_desktop_directores
